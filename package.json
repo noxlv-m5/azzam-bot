@@ -1,0 +1,31 @@
+{
+  "name": "mybot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vitalets/google-translate-api": "^9.2.1",
+    "axios": "^1.15.2",
+    "gpt-3-encoder": "^1.1.4",
+    "hercai": "^14.0.3",
+    "openai": "^6.35.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.7"
+  },
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://noxlv_m5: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@github.com/noxlv_m5/azzam-bot.git"
+  },
+  "bugs": {
+    "url": "https://github.com/noxlv_m5/azzam-bot/issues"
+  },
+  "homepage": "https://github.com/noxlv_m5/azzam-bot#readme",
+  "description": ""
+}
